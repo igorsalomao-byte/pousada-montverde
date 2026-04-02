@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pousada MontVerde — Itanhangá, RJ</title>
+<meta name="description" content="Pousada boutique em Itanhangá, RJ. Natureza, qualidade de vida e conforto impecável a minutos da praia, shoppings e montanhas.">
+<meta property="og:title" content="Pousada MontVerde — Itanhangá, RJ">
+<meta property="og:image" content="https://drive.google.com/thumbnail?id=14ARwIpk1tM3J6EqqtKYIejfNjAc5MmUf&sz=w1200">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#3c614f;--green2:#314c33;--gold:#92783b;--gold2:#7a6330;
+  --bg:#f5f3ef;--surface:#fff;--text:#232516;--muted:#a5a9b1;--light:#6b6f6a;
+  --border:rgba(60,97,79,.12);--shadow:0 4px 24px rgba(35,37,22,.07);
+  --font-d:'Georgia',serif;--font-b:'Raleway',sans-serif;
+  --ease:cubic-bezier(.25,.46,.45,.94);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:auto}
+body{background:var(--bg);color:var(--text);font-family:var(--font-b);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.7}
+img{max-width:100%;display:block;object-fit:cover}
+a{color:inherit;text-decoration:none}
+h1{font-family:var(--font-d);font-size:clamp(2.8rem,6vw,5.2rem);font-weight:400;letter-spacing:.03em;line-height:1.05}
+h2{font-family:var(--font-d);font-size:clamp(1.9rem,4vw,3rem);font-weight:400;line-height:1.15}
+h3{font-family:var(--font-d);font-size:clamp(1.2rem,2vw,1.55rem);font-weight:400}
+p{font-size:clamp(.9rem,1.1vw,1rem);line-height:1.85;color:var(--light);max-width:65ch}
+.overline{font-family:var(--font-b);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500}
+section{padding:clamp(5rem,10vw,8rem) 0}
+.container{max-width:1200px;margin:0 auto;padding:0 clamp(1.5rem,4vw,3rem)}
+.sec-head{margin-bottom:clamp(3rem,6vw,5rem)}.sec-head.c{text-align:center}.sec-head.c p{margin:0 auto}
+.divider{width:60px;height:1px;background:var(--gold)}
+.divider.cx{margin:1.5rem auto}
+.btn-green{display:inline-block;background:var(--green);color:#fff;padding:.85rem 2rem;font-family:var(--font-b);font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;font-weight:500;cursor:pointer;border:none;transition:all .3s var(--ease)}
+.btn-green:hover{background:#2e4d3c;transform:translateY(-1px)}
+.btn-gold{display:inline-block;background:var(--gold);color:#fff;padding:.85rem 2rem;font-family:var(--font-b);font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;font-weight:500;cursor:pointer;border:none;transition:all .3s var(--ease)}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-1px)}
+.btn-outline-w{display:inline-block;border:1px solid rgba(255,255,255,.6);color:#fff;padding:.85rem 2rem;font-family:var(--font-b);font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:all .3s}
+.btn-outline-w:hover{background:rgba(255,255,255,.15)}
+.badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(60,97,79,.08);border:1px solid rgba(60,97,79,.15);padding:.45rem .9rem;font-size:.78rem;color:var(--green);font-weight:500}
+/* pages */
+.page{display:none;animation:fadeIn .35s ease}
+.page.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+/* header */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.4rem 0;transition:all .4s var(--ease)}
+.hdr.hero-mode{background:transparent}
+.hdr.solid{background:rgba(245,243,239,.97);backdrop-filter:blur(20px);padding:.9rem 0;box-shadow:0 1px 0 var(--border)}
+.hdr-inner{max-width:1400px;margin:0 auto;padding:0 clamp(1.5rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--font-d);font-size:1.2rem;letter-spacing:.12em;text-transform:uppercase;font-weight:400;color:#fff;transition:color .4s;cursor:pointer}
+.hdr.solid .logo{color:var(--text)}
+.nav{display:flex;gap:2rem}
+.nav a{font-family:var(--font-b);font-size:.73rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:rgba(255,255,255,.85);position:relative;padding-bottom:4px;transition:color .3s;cursor:pointer}
+.hdr.solid .nav a{color:var(--text)}
+.nav a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--gold);transition:width .3s}
+.nav a:hover::after,.nav a.active::after{width:100%}
+.nav a.active{color:var(--gold)!important;font-weight:600}
+.hdr-btn{background:var(--gold);color:#fff;border:none;padding:.6rem 1.4rem;font-family:var(--font-b);font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:background .3s}
+.hdr-btn:hover{background:var(--gold2)}
+.ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:.5rem}
+.ham span{width:26px;height:1.5px;background:#fff;transition:all .3s}
+.hdr.solid .ham span{background:var(--text)}
+.ham.open span:nth-child(1){transform:rotate(45deg) translate(5px,4px);background:var(--text)}
+.ham.open span:nth-child(2){opacity:0}
+.ham.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-4px);background:var(--text)}
+.mobnav{position:fixed;inset:0;z-index:999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;opacity:0;visibility:hidden;transition:all .4s var(--ease)}
+.mobnav.open{opacity:1;visibility:visible}
+.mobnav a{font-family:var(--font-d);font-size:clamp(1.6rem,4vw,2.2rem);color:var(--text);cursor:pointer;transition:color .2s}
+.mobnav a:hover{color:var(--gold)}
+/* page hero */
+.pg-hero{position:relative;height:52vh;min-height:380px;display:flex;align-items:flex-end;overflow:hidden;padding-bottom:clamp(2rem,5vw,4rem)}
+.pg-hero img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover}
+.pg-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(35,37,22,.2),rgba(35,37,22,.65))}
+.pg-hero-c{position:relative;z-index:2;color:#fff;padding:0 clamp(1.5rem,4vw,3rem);max-width:1200px;margin:0 auto;width:100%}
+.pg-hero-c .overline{color:rgba(255,255,255,.65);display:block;margin-bottom:.6rem}
+.pg-hero-c h1{color:#fff;font-size:clamp(2.2rem,5vw,3.8rem)}
+/* lazy */
+img{opacity:0;transition:opacity .6s ease}
+img.loaded{opacity:1}
+/* whatsapp */
+.wa{position:fixed;bottom:2rem;right:2rem;z-index:9000;width:54px;height:54px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.35);transition:all .3s}
+.wa:hover{transform:scale(1.1)}
+/* cookie */
+.ck{position:fixed;bottom:0;left:0;right:0;z-index:9500;background:var(--surface);padding:1rem 2rem;border-top:1px solid var(--border);animation:slideUp .5s ease 2s both}
+@keyframes slideUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.ck-in{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
+.ck-in p{font-size:.8rem;color:var(--muted);margin:0;max-width:100%}
+.ck-in a{color:var(--green);text-decoration:underline}
+/* footer */
+.footer{background:var(--text);color:var(--bg);padding:clamp(3rem,6vw,5rem) 0 clamp(1.5rem,3vw,2.5rem)}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:clamp(2rem,4vw,3rem);margin-bottom:clamp(2rem,4vw,3rem)}
+.ft-logo{font-family:var(--font-d);font-size:1.1rem;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:.8rem;color:var(--bg);cursor:pointer}
+.ft-brand p{font-size:.83rem;color:rgba(245,243,239,.5);max-width:100%}
+.ft-col{display:flex;flex-direction:column;gap:.7rem}
+.ft-col h4{color:rgba(245,243,239,.4);font-size:.63rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.3rem}
+.ft-col a,.ft-col span{font-size:.85rem;color:rgba(245,243,239,.65);cursor:pointer;transition:color .2s}
+.ft-col a:hover,.ft-col span:hover{color:var(--gold)}
+.ft-bot{border-top:1px solid rgba(245,243,239,.1);padding-top:1.2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.ft-bot p{font-size:.77rem;color:rgba(245,243,239,.35);max-width:100%}
+.ft-bot a{color:var(--gold)}
+/* =========== HOME =========== */
+.hero{position:relative;height:100vh;min-height:620px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:115%;object-fit:cover}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(35,37,22,.28) 0%,rgba(35,37,22,.04) 40%,rgba(35,37,22,.62) 100%)}
+.hero-c{position:relative;z-index:2;text-align:center;color:#fff;padding:0 2rem;display:flex;flex-direction:column;align-items:center}
+.hero-c h1{color:#fff;margin:.8rem 0}
+.hero-tag{font-style:italic;font-size:clamp(.95rem,1.4vw,1.1rem);opacity:.88;letter-spacing:.04em;margin-bottom:1.5rem}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-bottom:2rem}
+.scroll-hint{display:flex;flex-direction:column;align-items:center;gap:.5rem;color:rgba(255,255,255,.65);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;position:absolute;bottom:2.2rem;left:50%;transform:translateX(-50%)}
+.scl{width:1px;height:38px;background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+.scl::after{content:'';position:absolute;top:-100%;left:0;width:1px;height:100%;background:#fff;animation:sd 2s ease infinite}
+@keyframes sd{0%{top:-100%}100%{top:100%}}
+.book-bar{background:rgba(35,37,22,.55);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.15);padding:1.3rem 1.8rem;display:flex;gap:1rem;align-items:flex-end;flex-wrap:wrap;justify-content:center}
+.bf{display:flex;flex-direction:column;gap:.3rem}
+.bf label{font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.7);font-family:var(--font-b)}
+.bf input,.bf select{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;padding:.6rem .9rem;font-family:var(--font-b);font-size:.88rem;outline:none;min-width:130px}
+.bf select option{background:#232516;color:#fff}
+.btn-book{background:var(--gold);color:#fff;border:none;padding:.7rem 1.6rem;font-family:var(--font-b);font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;cursor:pointer;transition:background .3s;white-space:nowrap}
+.btn-book:hover{background:var(--gold2)}
+/* about */
+.ab-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,5rem);align-items:center}
+.ab-img{overflow:hidden;aspect-ratio:4/5}
+.ab-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.ab-img:hover img{transform:scale(1.04)}
+.ab-txt h2{margin:1rem 0}
+.ab-txt .divider{margin:1.5rem 0}
+.ab-txt p{margin-bottom:1.2rem}
+.badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
+/* strip */
+.strip{background:var(--green2);padding:clamp(3rem,6vw,5rem) 0}
+.strip-g{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip-i{padding:clamp(1.5rem,3vw,2.5rem);text-align:center;border-right:1px solid rgba(255,255,255,.1)}
+.strip-i:last-child{border:none}
+.s-icon{font-size:2rem;margin-bottom:.8rem}
+.strip-i h4{color:#fff;font-size:.78rem;letter-spacing:.15em;margin-bottom:.3rem;font-family:var(--font-b);font-weight:600;text-transform:uppercase}
+.strip-i p{color:rgba(255,255,255,.6);font-size:.83rem;max-width:100%}
+/* rooms preview */
+.rp-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.rp-c{position:relative;overflow:hidden;aspect-ratio:3/4;cursor:pointer}
+.rp-c img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.rp-c:hover img{transform:scale(1.06)}
+.rp-c::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(35,37,22,.8),transparent 55%)}
+.rp-info{position:absolute;bottom:0;left:0;right:0;padding:1.5rem;color:#fff}
+.rp-info h3{font-size:1.1rem;margin-bottom:.2rem}
+.rp-info span{font-size:.73rem;letter-spacing:.08em;opacity:.75}
+/* reviews */
+.rv-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.rv-c{background:var(--bg);padding:clamp(1.5rem,3vw,2.5rem);border-top:3px solid var(--gold)}
+.rv-stars{color:var(--gold);margin-bottom:1rem;letter-spacing:.1em}
+.rv-txt{font-family:var(--font-d);font-style:italic;font-size:1rem;color:var(--text);line-height:1.7;margin-bottom:1.5rem;max-width:100%}
+.rv-auth strong{display:block;font-size:.83rem;font-weight:600;color:var(--text)}
+.rv-auth span{font-size:.75rem;color:var(--muted)}
+/* =========== SOBRE =========== */
+.st-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,5rem);align-items:center}
+.st-img{overflow:hidden;aspect-ratio:3/4}
+.st-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.st-img:hover img{transform:scale(1.03)}
+.st-txt h2{margin:1rem 0}
+.st-txt .divider{margin:1.5rem 0}
+.st-txt p{margin-bottom:1.1rem}
+.cc-g{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.cc-c{background:var(--surface);padding:clamp(1.5rem,3vw,2.5rem);border-left:3px solid var(--gold);box-shadow:var(--shadow)}
+.cc-ico{font-size:1.8rem;margin-bottom:.8rem}
+.cc-c h3{margin-bottom:.6rem;font-size:1.15rem}
+.cc-c p{max-width:100%}
+.vband{background:var(--green);padding:clamp(3rem,6vw,5rem) 0;text-align:center}
+.vband .overline{color:rgba(255,255,255,.6)}
+.vband h2{color:#fff;margin:1rem 0}
+.vband .divider{background:var(--gold);margin:1.5rem auto}
+.vband>p{color:rgba(255,255,255,.75);margin:0 auto}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.vn{font-family:var(--font-d);font-size:3.5rem;color:var(--gold);line-height:1;margin-bottom:.4rem}
+.vl{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+/* =========== ACOMODAÇÕES =========== */
+.fbr{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:clamp(2rem,4vw,3rem)}
+.fbtn{background:none;border:1px solid var(--border);color:var(--light);padding:.45rem 1.3rem;font-family:var(--font-b);font-size:.73rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s}
+.fbtn.active,.fbtn:hover{background:var(--green);border-color:var(--green);color:#fff}
+.rm-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.rc{background:var(--surface);box-shadow:var(--shadow);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.rc:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(35,37,22,.12)}
+.rc-img{position:relative;overflow:hidden;aspect-ratio:4/3}
+.rc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.rc:hover .rc-img img{transform:scale(1.06)}
+.rc-tag{position:absolute;top:1rem;left:1rem;background:var(--gold);color:#fff;padding:.22rem .7rem;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.rc-tag.g{background:var(--green)}
+.rc-b{padding:1.4rem 1.6rem}
+.rc-uh{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-bottom:.3rem}
+.rc-b h3{margin-bottom:.4rem}
+.rc-b>p{font-size:.88rem;margin-bottom:1rem;max-width:100%}
+.am{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1rem}
+.am span{background:rgba(60,97,79,.08);color:var(--green);padding:.2rem .6rem;font-size:.72rem;border:1px solid rgba(60,97,79,.12)}
+.rc-ft{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--border);padding-top:1rem}
+.cap{display:flex;flex-direction:column}
+.cap-l{font-size:.65rem;color:var(--muted)}
+.cap-v{font-family:var(--font-d);font-size:1.4rem;color:var(--text)}
+.am-band{background:var(--green);padding:clamp(3rem,6vw,5rem) 0;text-align:center}
+.am-band .overline{color:rgba(255,255,255,.6)}
+.am-band h2{color:#fff;margin:1rem 0}
+.am-band .divider{background:var(--gold);margin:1.5rem auto}
+.am-band>p{color:rgba(255,255,255,.75)}
+.am-g{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:clamp(2rem,4vw,3rem)}
+.am-i{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);padding:1.6rem 1rem;text-align:center}
+.am-ico{font-size:1.8rem;margin-bottom:.6rem}
+.am-i span{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.8);font-weight:500}
+/* =========== DIFERENCIAIS =========== */
+.df-b{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,5rem);align-items:center;margin-bottom:clamp(4rem,8vw,7rem)}
+.df-b:last-child{margin-bottom:0}
+.df-b.rev{direction:rtl}
+.df-b.rev>*{direction:ltr}
+.df-img{overflow:hidden;aspect-ratio:4/3;position:relative}
+.df-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.df-img:hover img{transform:scale(1.04)}
+.df-badge{position:absolute;bottom:1.2rem;left:1.2rem;background:rgba(35,37,22,.7);backdrop-filter:blur(8px);color:#fff;padding:.5rem 1rem;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-family:var(--font-b)}
+.df-t h2{margin:1rem 0}
+.df-t .divider{margin:1.5rem 0}
+.df-t p{margin-bottom:1rem}
+.hi-l{display:flex;flex-direction:column;gap:.7rem;margin-top:1.5rem}
+.hi{display:flex;gap:1rem;align-items:flex-start;padding:.9rem;background:rgba(60,97,79,.07);border-left:3px solid var(--green)}
+.hi-ico{font-size:1.2rem;flex-shrink:0}
+.hi strong{display:block;font-size:.83rem;font-weight:600;color:var(--green);margin-bottom:.15rem}
+.hi span{font-size:.83rem;color:var(--light)}
+.prx-band{background:var(--green2);padding:clamp(3rem,6vw,5rem) 0;text-align:center}
+.prx-band .overline{color:rgba(255,255,255,.6)}
+.prx-band h2{color:#fff;margin:1rem 0}
+.prx-band .divider{background:var(--gold);margin:1.5rem auto}
+.prx-band>p{color:rgba(255,255,255,.75);margin:0 auto}
+.prx-g{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:clamp(2rem,4vw,3rem)}
+.prx-c{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);padding:1.8rem 1.2rem;text-align:center;transition:background .3s}
+.prx-c:hover{background:rgba(255,255,255,.12)}
+.prx-ico{font-size:2.2rem;margin-bottom:.7rem}
+.prx-c h4{color:#fff;font-size:.83rem;letter-spacing:.1em;margin-bottom:.3rem;font-family:var(--font-b);text-transform:uppercase}
+.prx-c p{color:rgba(255,255,255,.6);font-size:.8rem;max-width:100%}
+/* =========== GALERIA =========== */
+.gal-g{columns:3;gap:.7rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.gi{break-inside:avoid;margin-bottom:.7rem;overflow:hidden;cursor:zoom-in;position:relative}
+.gi img{width:100%;display:block;transition:transform .5s var(--ease)}
+.gi:hover img{transform:scale(1.05)}
+.gi-ov{position:absolute;inset:0;background:rgba(60,97,79,0);display:flex;align-items:center;justify-content:center;transition:background .3s;font-size:1.8rem;color:#fff;opacity:0}
+.gi:hover .gi-ov{background:rgba(60,97,79,.2);opacity:1}
+.lb{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.96);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:all .35s}
+.lb.open{opacity:1;visibility:visible}
+.lb-img{max-width:90vw;max-height:85vh;object-fit:contain}
+.lb-close{position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;color:#fff;font-size:2.5rem;cursor:pointer;line-height:1}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:2rem;cursor:pointer;padding:.7rem 1.1rem;transition:background .2s}
+.lb-prev:hover,.lb-next:hover{background:rgba(255,255,255,.2)}
+.lb-prev{left:1.5rem}.lb-next{right:1.5rem}
+.lb-cnt{position:absolute;bottom:1.5rem;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.5);font-size:.78rem;letter-spacing:.1em}
+.gal-cta{background:var(--green);padding:clamp(3rem,6vw,5rem) 0;text-align:center}
+.gal-cta .overline{color:rgba(255,255,255,.6);display:block;margin-bottom:.7rem}
+.gal-cta h2{color:#fff;margin-bottom:1rem}
+.gal-cta p{color:rgba(255,255,255,.75);margin:0 auto 2rem}
+/* =========== LOCALIZAÇÃO =========== */
+.map-lay{display:grid;grid-template-columns:1fr 1.5fr;min-height:520px}
+.map-side{padding:clamp(2.5rem,5vw,4rem);background:var(--surface);display:flex;flex-direction:column;justify-content:center}
+.map-side h2{margin:1rem 0}
+.map-side .divider{margin:1.5rem 0}
+.map-side p{margin-bottom:1rem}
+.map-embed{background:var(--bg)}
+.map-embed iframe{width:100%;height:100%;min-height:520px;border:0;display:block}
+.dist-g{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.dc{background:var(--surface);padding:clamp(1.5rem,3vw,2.5rem);box-shadow:var(--shadow)}
+.dc-hd{display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:2px solid var(--gold)}
+.dc-hd .di{font-size:1.8rem}
+.dc-hd h3{font-size:1.1rem}
+.di-rows{display:flex;flex-direction:column;gap:.8rem}
+.dr{display:flex;align-items:flex-start;gap:.8rem;padding:.6rem 0;border-bottom:1px solid var(--border)}
+.dr:last-child{border:none}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:.45rem}
+.dr strong{display:block;font-size:.87rem;font-weight:600;color:var(--text);margin-bottom:.1rem}
+.dr span{font-size:.8rem;color:var(--muted)}
+.dr-t{margin-left:auto;font-family:var(--font-d);font-size:.95rem;color:var(--green);white-space:nowrap}
+.how-band{background:var(--green2);padding:clamp(3rem,6vw,5rem) 0}
+.how-hd{text-align:center;max-width:600px;margin:0 auto clamp(2.5rem,5vw,4rem)}
+.how-hd .overline{color:rgba(255,255,255,.6)}
+.how-hd h2{color:#fff;margin:1rem 0}
+.how-hd .divider{background:var(--gold);margin:1.5rem auto}
+.how-g{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.hw{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);padding:clamp(1.5rem,3vw,2.5rem)}
+.hw-ico{font-size:2rem;margin-bottom:1rem}
+.hw h3{color:#fff;margin-bottom:.6rem;font-size:1.05rem}
+.hw p{color:rgba(255,255,255,.65);font-size:.85rem;max-width:100%}
+.addr-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,5rem);align-items:center}
+.addr-items{display:flex;flex-direction:column;gap:1.5rem;margin-top:1.5rem}
+.ai{display:flex;gap:1rem;align-items:flex-start}
+.ai-ico{font-size:1.3rem;flex-shrink:0}
+.ai strong{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:.2rem;font-weight:600;font-family:var(--font-b)}
+.ai span{font-size:.92rem;color:var(--light)}
+.addr-img{overflow:hidden;aspect-ratio:4/3}
+.addr-img img{width:100%;height:100%;object-fit:cover}
+/* =========== CONTATO =========== */
+.bk-band{background:var(--green);padding:clamp(3rem,6vw,5rem) 0}
+.bk-in{max-width:900px;margin:0 auto;text-align:center}
+.bk-in .overline{color:rgba(255,255,255,.6);display:block;margin-bottom:.7rem}
+.bk-in h2{color:#fff;margin-bottom:1rem}
+.bk-in .divider{background:var(--gold);margin:1.5rem auto}
+.bk-in>p{color:rgba(255,255,255,.75);margin:0 auto 2rem}
+.bk-zone{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:clamp(1.5rem,3vw,2.5rem)}
+.bk-row{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:1rem;align-items:flex-end}
+.bkf{display:flex;flex-direction:column;gap:.35rem;text-align:left}
+.bkf label{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.65);font-family:var(--font-b)}
+.bkf input,.bkf select{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;padding:.7rem .9rem;font-family:var(--font-b);font-size:.88rem;outline:none;width:100%}
+.bkf select option{background:#232516}
+.btn-bk{background:var(--gold);color:#fff;border:none;padding:.75rem 1.8rem;font-family:var(--font-b);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;cursor:pointer;transition:background .3s;white-space:nowrap}
+.btn-bk:hover{background:var(--gold2)}
+.ct-lay{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(3rem,6vw,5rem)}
+.ci h2{margin:1rem 0}
+.ci .divider{margin:1.5rem 0}
+.ci-items{display:flex;flex-direction:column;gap:1.5rem;margin-top:1.5rem}
+.ci-i{display:flex;gap:1.1rem;align-items:flex-start}
+.ci-ico{width:42px;height:42px;background:rgba(60,97,79,.09);border:1px solid rgba(60,97,79,.14);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.ci-i strong{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.2rem;font-weight:600;font-family:var(--font-b)}
+.ci-i span{font-size:.9rem;color:var(--light)}
+.soc-r{display:flex;gap:.7rem;margin-top:1.5rem}
+.soc-b{display:flex;align-items:center;gap:.5rem;border:1px solid var(--border);padding:.55rem 1.1rem;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--light);transition:all .3s;cursor:pointer;font-family:var(--font-b)}
+.soc-b:hover{background:var(--green);border-color:var(--green);color:#fff}
+.cf{background:var(--surface);padding:clamp(1.8rem,3vw,2.8rem);box-shadow:var(--shadow)}
+.cf-title{font-family:var(--font-d);font-size:1.35rem;margin-bottom:1.5rem}
+.fg{margin-bottom:1rem}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg label{display:block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.35rem;font-weight:500;font-family:var(--font-b)}
+.cf input,.cf select,.cf textarea{width:100%;background:var(--bg);border:1px solid var(--border);color:var(--text);padding:.8rem 1rem;font-family:var(--font-b);font-size:.88rem;outline:none;transition:border-color .3s}
+.cf input:focus,.cf textarea:focus{border-color:var(--green)}
+.cf textarea{resize:vertical;min-height:100px}
+.cf input::placeholder,.cf textarea::placeholder{color:var(--muted)}
+.ok-msg{display:none;background:rgba(60,97,79,.1);border:1px solid rgba(60,97,79,.25);color:var(--green);padding:1rem;text-align:center;margin-top:1rem;font-size:.88rem}
+.ok-msg.show{display:block}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;cursor:pointer}
+.faq-q h4{font-family:var(--font-d);font-size:1rem;font-weight:400;color:var(--text)}
+.faq-tog{font-size:1.4rem;color:var(--gold);transition:transform .3s;flex-shrink:0}
+.faq-item.open .faq-tog{transform:rotate(45deg)}
+.faq-ans{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+.faq-item.open .faq-ans{max-height:180px;padding-bottom:1.2rem}
+.faq-ans p{font-size:.9rem;max-width:100%}
+/* =========== RESPONSIVE =========== */
+@media(max-width:1024px){
+  .rm-g{grid-template-columns:repeat(2,1fr)}
+  .ft-grid{grid-template-columns:1fr 1fr}
+  .am-g{grid-template-columns:repeat(2,1fr)}
+  .prx-g{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .nav,.hdr-btn{display:none}
+  .ham{display:flex}
+  .ab-grid,.st-g,.df-b,.df-b.rev,.addr-g,.ct-lay,.map-lay{grid-template-columns:1fr;direction:ltr}
+  .df-b.rev>*{direction:ltr}
+  .strip-g{grid-template-columns:repeat(2,1fr)}
+  .rp-g,.rv-g,.cc-g,.dist-g,.how-g{grid-template-columns:1fr}
+  .gal-g{columns:2}
+  .fr,.bk-row{grid-template-columns:1fr}
+  .book-bar{flex-direction:column;align-items:stretch}
+  .bf input,.bf select{min-width:100%}
+  .vg{grid-template-columns:1fr;gap:1.5rem}
+  .ft-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+  .gal-g{columns:1}
+  .strip-g{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr}
+  .am-g{grid-template-columns:1fr 1fr}
+}
+@media(min-width:769px){.ham{display:none!important}.mobnav{display:none!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="hdr hero-mode" id="hdr">
+  <div class="hdr-inner">
+    <span class="logo" onclick="goTo('home')">MontVerde</span>
+    <nav class="nav">
+      <a onclick="goTo('sobre')" data-page="sobre">Sobre</a>
+      <a onclick="goTo('acomodacoes')" data-page="acomodacoes">Acomodações</a>
+      <a onclick="goTo('diferenciais')" data-page="diferenciais">Diferenciais</a>
+      <a onclick="goTo('galeria')" data-page="galeria">Galeria</a>
+      <a onclick="goTo('localizacao')" data-page="localizacao">Localização</a>
+      <a onclick="goTo('contato')" data-page="contato">Contato</a>
+    </nav>
+    <button class="hdr-btn" onclick="goTo('contato')">Reservar</button>
+    <button class="ham" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobnav" id="mobnav">
+  <a onclick="goTo('sobre');closeMob()">Sobre</a>
+  <a onclick="goTo('acomodacoes');closeMob()">Acomodações</a>
+  <a onclick="goTo('diferenciais');closeMob()">Diferenciais</a>
+  <a onclick="goTo('galeria');closeMob()">Galeria</a>
+  <a onclick="goTo('localizacao');closeMob()">Localização</a>
+  <a onclick="goTo('contato');closeMob()">Contato</a>
+  <span class="btn-gold" style="margin-top:.5rem" onclick="goTo('contato');closeMob()">Reservar Agora</span>
+</div>
+
+<!-- ================================================================ HOME ================================================================ -->
+<div id="page-home" class="page active">
+  <section class="hero">
+    <div class="hero-bg"><img src="https://drive.google.com/thumbnail?id=14ARwIpk1tM3J6EqqtKYIejfNjAc5MmUf&sz=w1920" alt="Pousada MontVerde — vista com Pedra da Gávea" fetchpriority="high" class="loaded"></div>
+    <div class="hero-ov"></div>
+    <div class="hero-c">
+      <p class="overline" style="color:rgba(255,255,255,.75)">Pousada Boutique · Itanhangá, RJ</p>
+      <h1>MontVerde</h1>
+      <div class="divider" style="background:var(--gold);margin:.8rem auto 1.5rem"></div>
+      <p class="hero-tag">O descanso que você merece,<br>perto de tudo que você ama.</p>
+      <div class="hero-ctas">
+        <span class="btn-gold" onclick="goTo('contato')">Reservar Estadia</span>
+        <span class="btn-outline-w" onclick="goTo('sobre')">Conhecer a Pousada</span>
+      </div>
+      <!-- MOTOR DE RESERVAS — substituir pelo HTML do provedor -->
+      <div class="book-bar">
+        <div class="bf"><label>Check-in</label><input type="date"></div>
+        <div class="bf"><label>Check-out</label><input type="date"></div>
+        <div class="bf"><label>Hóspedes</label><select><option>1 hóspede</option><option selected>2 hóspedes</option><option>3 hóspedes</option><option>4+</option></select></div>
+        <button class="btn-book">Verificar Disponibilidade</button>
+      </div>
+      <!-- FIM MOTOR DE RESERVAS -->
+    </div>
+    <div class="scroll-hint"><span>Explore</span><div class="scl"></div></div>
+  </section>
+
+  <section style="background:var(--surface)">
+    <div class="container">
+      <div class="ab-grid">
+        <div class="ab-img"><img src="https://drive.google.com/thumbnail?id=1GsJHS_YKNPyRa5wpP6CNEp4WitnLF451&sz=w800" alt="Entrada da Pousada MontVerde" loading="lazy"></div>
+        <div class="ab-txt">
+          <p class="overline">Nossa Essência</p>
+          <h2>O off junto com<br>a agitação da cidade</h2>
+          <div class="divider"></div>
+          <p>A Pousada MontVerde nasceu do desejo de oferecer qualidade de vida sem abrir mão da praticidade. Natureza e conveniência se encontram em perfeito equilíbrio em Itanhangá, Rio de Janeiro.</p>
+          <p>Com 16 unidades habitacionais cuidadosamente projetadas, quartos impecáveis, atendimento humanizado e um café da manhã que é verdadeiro ponto forte da casa.</p>
+          <div class="badges">
+            <span class="badge">🦜 Fauna Local</span>
+            <span class="badge">☕ Café Incluso</span>
+            <span class="badge">🌿 Área Verde</span>
+            <span class="badge">♥ Atendimento Humanizado</span>
+          </div>
+          <span class="btn-green" style="display:inline-block;margin-top:2rem" onclick="goTo('sobre')">Conhecer Nossa História →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="container">
+      <div class="strip-g">
+        <div class="strip-i"><div class="s-icon">🏊</div><h4>Piscina & Sauna</h4><p>Relaxe e recarregue as energias</p></div>
+        <div class="strip-i"><div class="s-icon">🦜</div><h4>Fauna Exuberante</h4><p>Tucanos e papagaios ao redor</p></div>
+        <div class="strip-i"><div class="s-icon">☕</div><h4>Café da Manhã</h4><p>Incluso — ponto forte da casa</p></div>
+        <div class="strip-i"><div class="s-icon">🌊</div><h4>Praia a Minutos</h4><p>Barra da Tijuca e Recreio</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="sec-head c">
+        <p class="overline">16 Unidades Habitacionais</p>
+        <h2>Acomodações</h2>
+        <div class="divider cx"></div>
+        <p>Quartos impecáveis para todos os perfis — todos com ar-condicionado e banheiro privativo.</p>
+      </div>
+      <div class="rp-g">
+        <div class="rp-c" onclick="goTo('acomodacoes')">
+          <img src="https://drive.google.com/thumbnail?id=10MoXr4Nxe-O0X6FYwqmJ_dWFRuDPwZEr&sz=w800" alt="Quarto duplo" loading="lazy">
+          <div class="rp-info"><h3>Duplo & Queen</h3><span>Para casais</span></div>
+        </div>
+        <div class="rp-c" onclick="goTo('acomodacoes')">
+          <img src="https://drive.google.com/thumbnail?id=1EK5-ypWzhctID7bNvjN9vDo0EbW3uJdy&sz=w800" alt="Quarto triplo" loading="lazy">
+          <div class="rp-info"><h3>Triplo & Quádruplo</h3><span>Para famílias</span></div>
+        </div>
+        <div class="rp-c" onclick="goTo('acomodacoes')">
+          <img src="https://drive.google.com/thumbnail?id=1LVWtzKSHFZ9fRVhyRxYZo0MaWMU93_zk&sz=w800" alt="Quarto grupo" loading="lazy">
+          <div class="rp-info"><h3>Sêxtuplo & Óctuplo</h3><span>Para grupos</span></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:3rem">
+        <span class="btn-green" onclick="goTo('acomodacoes')">Ver Todas as Acomodações →</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--surface)">
+    <div class="container">
+      <div class="sec-head c">
+        <p class="overline">O que dizem nossos hóspedes</p>
+        <h2>Depoimentos</h2>
+        <div class="divider cx"></div>
+      </div>
+      <div class="rv-g">
+        <div class="rv-c"><div class="rv-stars">★★★★★</div><p class="rv-txt">"Lugar incrível! A localização é perfeita — natureza na porta e tudo perto. O café da manhã é excepcional!"</p><div class="rv-auth"><strong>Ana Lima</strong><span>São Paulo, SP</span></div></div>
+        <div class="rv-c"><div class="rv-stars">★★★★★</div><p class="rv-txt">"Quarto impecável, piscina ótima e os tucanos pela manhã são inesquecíveis. Com a família foi incrível!"</p><div class="rv-auth"><strong>Carlos Mendes</strong><span>Belo Horizonte, MG</span></div></div>
+        <div class="rv-c"><div class="rv-stars">★★★★★</div><p class="rv-txt">"Atendimento humanizado de verdade. A equipe faz de tudo para você se sentir em casa. Recomendo demais!"</p><div class="rv-auth"><strong>Fernanda Costa</strong><span>Rio de Janeiro, RJ</span></div></div>
+      </div>
+    </div>
+  </section>
+</div><!-- /home -->
+
+<!-- ================================================================ SOBRE ================================================================ -->
+<div id="page-sobre" class="page">
+  <div class="pg-hero">
+    <img src="https://drive.google.com/thumbnail?id=1j9ItMp7Nv1X6Ml-XNd2w3cjcsMwrzaUH&sz=w1920" alt="MontVerde com Pedra da Gávea ao fundo" class="loaded">
+    <div class="pg-hero-c"><span class="overline">Nossa Essência</span><h1>Sobre a MontVerde</h1></div>
+  </div>
+
+  <section style="background:var(--surface)">
+    <div class="container">
+      <div class="st-g">
+        <div class="st-img"><img src="https://drive.google.com/thumbnail?id=1pwXRfuRMXG7EuQq6bG_Kns66SKzi43s1&sz=w800" alt="Fachada da Pousada MontVerde" loading="lazy"></div>
+        <div class="st-txt">
+          <p class="overline">Nossa História</p>
+          <h2>Uma pousada com alma,<br>construída com intenção</h2>
+          <div class="divider"></div>
+          <p>A Pousada MontVerde nasceu de uma visão clara: oferecer ao viajante moderno a experiência do verdadeiro descanso sem sacrificar a praticidade. Localizada em Itanhangá, na Rua Itália Fausta — a pousada foi projetada para ser um ponto de equilíbrio raro.</p>
+          <p>Cada detalhe foi pensado com cuidado — desde o paisagismo, que preserva a fauna local com tucanos e papagaios, até a curadoria dos quartos, impecáveis em conforto e estética.</p>
+          <p>A ideia central é simples e poderosa: <em>"O off junto com a agitação da cidade."</em> Acorde com pássaros cantando, tome um café excepcional, e em minutos esteja na praia, no shopping ou nas montanhas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sec-head c">
+        <p class="overline">Nossa Proposta</p>
+        <h2>O que nos define</h2>
+        <div class="divider cx"></div>
+        <p>A combinação certa para quem quer aproveitar ao máximo o Rio de Janeiro.</p>
+      </div>
+      <div class="cc-g">
+        <div class="cc-c"><div class="cc-ico">🌿</div><h3>Desconexão com Praticidade</h3><p>Área verde exuberante, piscina e sauna a poucos passos de toda a vida urbana que você precisa.</p></div>
+        <div class="cc-c"><div class="cc-ico">🏖️</div><h3>Proximidade Estratégica</h3><p>Praia, shoppings, montanhas e região urbana — tudo perto. Base perfeita para explorar o Rio.</p></div>
+        <div class="cc-c"><div class="cc-ico">✨</div><h3>Qualidade de Vida</h3><p>Foco total na experiência. Quartos impecáveis, café diferenciado e atendimento genuinamente humanizado.</p></div>
+        <div class="cc-c"><div class="cc-ico">🦜</div><h3>Natureza Presente</h3><p>Tucanos, papagaios e a Pedra da Gávea no horizonte — uma atmosfera rara a minutos da cidade.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="vband">
+    <div class="container">
+      <p class="overline">Em Números</p>
+      <h2>A MontVerde em dados</h2>
+      <div class="divider"></div>
+      <p>Uma pousada pensada para experiências inesquecíveis.</p>
+      <div class="vg">
+        <div style="text-align:center"><div class="vn">16</div><div class="vl">Unidades Habitacionais</div></div>
+        <div style="text-align:center"><div class="vn">5★</div><div class="vl">Avaliação Média</div></div>
+        <div style="text-align:center"><div class="vn">100%</div><div class="vl">Banheiro Privativo</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section style="background:var(--surface)">
+    <div class="container">
+      <div class="st-g">
+        <div class="st-img"><img src="https://drive.google.com/thumbnail?id=1Y5Qn2tHL8sbFxOeJXenoDUlyOmEWuqun&sz=w800" alt="Área verde da MontVerde" loading="lazy"></div>
+        <div class="st-txt">
+          <p class="overline">Atendimento</p>
+          <h2>Humanizado<br>por natureza</h2>
+          <div class="divider"></div>
+          <p>Nossa equipe foi formada com um princípio central: o hóspede em primeiro lugar, sempre. Não como protocolo, mas como cultura. Cada pessoa que chega à MontVerde é recebida com atenção real e cuidado genuíno.</p>
+          <p>Acreditamos que uma estadia inesquecível não é feita apenas de instalações — é feita de conexão humana, de pequenos gestos e da sensação de estar em casa.</p>
+          <div class="badges" style="margin-top:1.5rem">
+            <span class="badge">♥ Atendimento Humanizado</span>
+            <span class="badge">☕ Café Incluso</span>
+            <span class="badge">🌿 Área Verde</span>
+            <span class="badge">🏊 Piscina & Sauna</span>
+          </div>
+          <span class="btn-green" style="display:inline-block;margin-top:2rem" onclick="goTo('contato')">Fale Conosco →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- /sobre -->
+
+<!-- ================================================================ ACOMODAÇÕES ================================================================ -->
+<div id="page-acomodacoes" class="page">
+  <div class="pg-hero">
+    <img src="https://drive.google.com/thumbnail?id=12608BHw_PTep-RHBsEq7Us1UKH9eKLcX&sz=w1920" alt="Quartos MontVerde" class="loaded">
+    <div class="pg-hero-c"><span class="overline">16 Unidades Habitacionais</span><h1>Acomodações</h1></div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="sec-head c">
+        <p class="overline">Refúgio & Conforto</p>
+        <h2>Quartos para cada perfil</h2>
+        <div class="divider cx"></div>
+        <p>Do casal ao grupo de amigos — todas as unidades com ar-condicionado e banheiro privativo.</p>
+      </div>
+      <div class="fbr">
+        <button class="fbtn active" onclick="filterRooms('all',this)">Todos</button>
+        <button class="fbtn" onclick="filterRooms('casal',this)">Para Casais</button>
+        <button class="fbtn" onclick="filterRooms('familia',this)">Para Famílias</button>
+        <button class="fbtn" onclick="filterRooms('grupo',this)">Para Grupos</button>
+      </div>
+      <div class="rm-g" id="roomsGrid">
+
+        <div class="rc" data-type="casal">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=10MoXr4Nxe-O0X6FYwqmJ_dWFRuDPwZEr&sz=w800" alt="UH 01/07 Duplo Casal" loading="lazy"><div class="rc-tag">Casais</div></div>
+          <div class="rc-b"><span class="rc-uh">UH 01 / 07</span><h3>Duplo Casal</h3><p>Cama de casal, conforto e intimidade para dois.</p>
+          <div class="am"><span>🛏 Cama casal</span><span>❄️ Ar-cond.</span><span>🚿 Banheiro privativo</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">2</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="casal">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=1EK5-ypWzhctID7bNvjN9vDo0EbW3uJdy&sz=w800" alt="UH 08/09 Duplo Queen" loading="lazy"><div class="rc-tag" style="background:var(--green)">Premium</div></div>
+          <div class="rc-b"><span class="rc-uh">UH 08 / 09</span><h3>Duplo Queen</h3><p>Cama Queen, TV, frigobar, mesa e abajur de chão. O máximo para casais.</p>
+          <div class="am"><span>🛏 Queen</span><span>📺 TV</span><span>🧊 Frigobar</span><span>❄️ Ar-cond.</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">2</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="casal">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=1LVWtzKSHFZ9fRVhyRxYZo0MaWMU93_zk&sz=w800" alt="UH 05/06 Duplo Beliche" loading="lazy"></div>
+          <div class="rc-b"><span class="rc-uh">UH 05 / 06</span><h3>Duplo Beliche</h3><p>Beliche com criado mudo. Prático e aconchegante para duplas.</p>
+          <div class="am"><span>🛏 Beliche</span><span>🛋 Criado mudo</span><span>❄️ Ar-cond.</span><span>🚿 Banheiro privativo</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">2</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="casal">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=12608BHw_PTep-RHBsEq7Us1UKH9eKLcX&sz=w800" alt="UH 16 Duplo Casal" loading="lazy"></div>
+          <div class="rc-b"><span class="rc-uh">UH 16</span><h3>Duplo Casal</h3><p>Cama de casal, criado mudo e frigobar. Tudo que você precisa.</p>
+          <div class="am"><span>🛏 Cama casal</span><span>🛋 Criado mudo</span><span>🧊 Frigobar</span><span>❄️ Ar-cond.</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">2</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="familia">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=1RB-iGuQuhDCsLPoGltdlDW5EPTgvrK4p&sz=w800" alt="UH 02/03 Triplo Beliche" loading="lazy"><div class="rc-tag">Famílias</div></div>
+          <div class="rc-b"><span class="rc-uh">UH 02 / 03 / 13</span><h3>Triplo Beliche</h3><p>Beliche (casal + solteiro), cadeira, armário e frigobar. Perfeito para trio.</p>
+          <div class="am"><span>🛏 Beliche</span><span>🪑 Cadeira</span><span>🗄 Armário</span><span>🧊 Frigobar</span><span>❄️ Ar-cond.</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">3</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="familia">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=1tUviW_6NjaMqHi91ytkt7LeIN6avg9gH&sz=w800" alt="UH 12 Triplo" loading="lazy"></div>
+          <div class="rc-b"><span class="rc-uh">UH 12</span><h3>Triplo Casal + Solteiro</h3><p>Cama de casal + solteiro, criado mudo e frigobar. Família pequena.</p>
+          <div class="am"><span>🛏 Casal + solteiro</span><span>🛋 Criado mudo</span><span>🧊 Frigobar</span><span>❄️ Ar-cond.</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">3</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="familia">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=1WpsQ9jS2NEwBdkg6-BadqbeOu2fzjRur&sz=w800" alt="UH 04 Quádruplo" loading="lazy"><div class="rc-tag">Família</div></div>
+          <div class="rc-b"><span class="rc-uh">UH 04</span><h3>Quádruplo Completo</h3><p>Beliche + cama box, TV, mesa e frigobar. O mais completo para famílias.</p>
+          <div class="am"><span>🛏 Beliche + box</span><span>📺 TV</span><span>🧊 Frigobar</span><span>🖥 Mesa</span><span>❄️ Ar-cond.</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">4</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="familia">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=15341lbMh-4YPYAoogv5VcJD1wDMgEp0T&sz=w800" alt="UH 14 Quádruplo" loading="lazy"></div>
+          <div class="rc-b"><span class="rc-uh">UH 14</span><h3>Quádruplo</h3><p>Cama casal + 2 solteiros com criado mudo. Espaço para toda a família.</p>
+          <div class="am"><span>🛏 Casal + 2 sol.</span><span>🛋 Criado mudo</span><span>❄️ Ar-cond.</span><span>🚿 Banheiro privativo</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">4</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="grupo">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=12jIo2pHrOJNhCuu3f_x2QaHZI6OdgYRV&sz=w800" alt="UH 11/15 Sêxtuplo" loading="lazy"><div class="rc-tag g">Grupos</div></div>
+          <div class="rc-b"><span class="rc-uh">UH 11 / 15</span><h3>Sêxtuplo</h3><p>Beliches com criado mudo e frigobar. Solução para grupos de 6.</p>
+          <div class="am"><span>🛏 Beliches</span><span>🛋 Criado mudo</span><span>🧊 Frigobar</span><span>❄️ Ar-cond.</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">6</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+        <div class="rc" data-type="grupo">
+          <div class="rc-img"><img src="https://drive.google.com/thumbnail?id=1VuWVX0_kT3k3t2pnU8vMOYDMWNjpBc0K&sz=w800" alt="UH 10 Óctuplo" loading="lazy"><div class="rc-tag g">Grupos grandes</div></div>
+          <div class="rc-b"><span class="rc-uh">UH 10</span><h3>Óctuplo</h3><p>Beliches com criado mudo e frigobar. A maior unidade da pousada.</p>
+          <div class="am"><span>🛏 Beliches</span><span>🛋 Criado mudo</span><span>🧊 Frigobar</span><span>❄️ Ar-cond.</span></div>
+          <div class="rc-ft"><div class="cap"><span class="cap-l">Hóspedes</span><span class="cap-v">8</span></div><span class="btn-gold" style="font-size:.72rem;padding:.55rem 1.2rem" onclick="goTo('contato')">Reservar</span></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="am-band">
+    <div class="container" style="text-align:center">
+      <p class="overline">Todas as unidades</p>
+      <h2>O que todo quarto tem</h2>
+      <div class="divider" style="margin:1.5rem auto;background:var(--gold)"></div>
+      <p style="color:rgba(255,255,255,.75);margin:0 auto">Independente da unidade, conforto essencial e privacidade total garantidos.</p>
+      <div class="am-g">
+        <div class="am-i"><div class="am-ico">❄️</div><span>Ar-condicionado</span></div>
+        <div class="am-i"><div class="am-ico">🚿</div><span>Banheiro Privativo</span></div>
+        <div class="am-i"><div class="am-ico">🛏</div><span>Roupa de Cama</span></div>
+        <div class="am-i"><div class="am-ico">🧴</div><span>Amenidades</span></div>
+      </div>
+    </div>
+  </div>
+</div><!-- /acomodacoes -->
+
+<!-- ================================================================ DIFERENCIAIS ================================================================ -->
+<div id="page-diferenciais" class="page">
+  <div class="pg-hero">
+    <img src="https://drive.google.com/thumbnail?id=1JrVOeG325U_2kNBvIy7gVZFfvwI7035w&sz=w1920" alt="Piscina MontVerde com quiosque" class="loaded">
+    <div class="pg-hero-c"><span class="overline">Por que nos escolher</span><h1>Nossos Diferenciais</h1></div>
+  </div>
+
+  <section style="background:var(--surface)">
+    <div class="container">
+
+      <div class="df-b">
+        <div class="df-img"><img src="https://drive.google.com/thumbnail?id=15YD3kF5L6E3s6M1nhB8lXOs6HcvD3QuK&sz=w800" alt="Piscina da MontVerde" loading="lazy"><div class="df-badge">Área de Lazer</div></div>
+        <div class="df-t">
+          <p class="overline">Lazer & Bem-Estar</p>
+          <h2>Piscina & Sauna</h2>
+          <div class="divider"></div>
+          <p>A MontVerde conta com área de lazer cuidadosamente mantida, com piscina e sauna disponíveis para os hóspedes. Um espaço para relaxar e recarregar as energias entre as aventuras pela cidade.</p>
+          <p>A área externa ampla e valorizada permite aproveitar o verde, o silêncio e o conforto ao ar livre — uma experiência rara a minutos de tudo.</p>
+          <div class="hi-l">
+            <div class="hi"><span class="hi-ico">🏊</span><div><strong>Piscina</strong><span>Área ampla e bem mantida para os hóspedes</span></div></div>
+            <div class="hi"><span class="hi-ico">🧖</span><div><strong>Sauna</strong><span>Para relaxamento profundo e recuperação</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="df-b rev">
+        <div class="df-img"><img src="https://drive.google.com/thumbnail?id=1X-hFWrk9rV4ffGCq2JhhAGEMga4_XPm4&sz=w800" alt="Área verde e comodidades" loading="lazy"><div class="df-badge">Área Verde</div></div>
+        <div class="df-t">
+          <p class="overline">Natureza & Fauna</p>
+          <h2>Um jardim<br>com vida própria</h2>
+          <div class="divider"></div>
+          <p>Nossa área verde é habitada por tucanos e papagaios que fazem parte da experiência diária da pousada. Acordar com pássaros exóticos cantando é um dos momentos mais especiais que os hóspedes relatam.</p>
+          <p>E ao olhar para o horizonte, a Pedra da Gávea emoldura cada amanhecer — uma das vistas mais icônicas do Rio de Janeiro do conforto da pousada.</p>
+          <div class="hi-l">
+            <div class="hi"><span class="hi-ico">🦜</span><div><strong>Tucanos & Papagaios</strong><span>Presença frequente na área verde da pousada</span></div></div>
+            <div class="hi"><span class="hi-ico">🏔️</span><div><strong>Vista Pedra da Gávea</strong><span>Paisagem icônica do Rio no horizonte</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="df-b">
+        <div class="df-img"><img src="https://drive.google.com/thumbnail?id=14vG3oZvyXz5fjlO0LV-5UeRJviZ52mSS&sz=w800" alt="Comodidades MontVerde" loading="lazy"><div class="df-badge">Equipe MontVerde</div></div>
+        <div class="df-t">
+          <p class="overline">Atendimento</p>
+          <h2>Humanizado<br>por convicção</h2>
+          <div class="divider"></div>
+          <p>Na MontVerde, o atendimento humanizado não é um protocolo — é uma cultura. Cada hóspede é recebido com atenção genuína, foco na experiência e cuidado real.</p>
+          <p>Quartos descritos como impecáveis pelos nossos hóspedes, combinados com atendimento que preza pelo detalhe, criam uma experiência que vai além de uma simples hospedagem.</p>
+          <div class="hi-l">
+            <div class="hi"><span class="hi-ico">♥</span><div><strong>Foco na Experiência</strong><span>Cada detalhe pensado para o hóspede</span></div></div>
+            <div class="hi"><span class="hi-ico">✨</span><div><strong>Quartos Impecáveis</strong><span>Limpeza e manutenção de altíssimo padrão</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="df-b rev" style="margin-bottom:0">
+        <div class="df-img"><img src="https://drive.google.com/thumbnail?id=1bwhZKxflr8mtVvKhVsjxYqMIISXuzaGM&sz=w800" alt="Café da manhã MontVerde" loading="lazy"><div class="df-badge">Gastronomia</div></div>
+        <div class="df-t">
+          <p class="overline">Café da Manhã</p>
+          <h2>O melhor começo<br>de dia</h2>
+          <div class="divider"></div>
+          <p>Nosso café da manhã é amplamente reconhecido pelos hóspedes como um dos pontos mais fortes da pousada. Variedade e capricho que transformam a primeira refeição em experiência memorável. Incluso na estadia.</p>
+          <div class="hi-l">
+            <div class="hi"><span class="hi-ico">☕</span><div><strong>Incluso na Estadia</strong><span>Café, achocolatado, pães, frios, frutas e mais</span></div></div>
+            <div class="hi"><span class="hi-ico">🍓</span><div><strong>Variedade e Qualidade</strong><span>Cardápio completo servido com carinho</span></div></div>
+          </div>
+          <span class="btn-green" style="display:inline-block;margin-top:2rem" onclick="goTo('contato')">Reservar e Incluir Café →</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="prx-band">
+    <div class="container" style="text-align:center">
+      <p class="overline">Localização Estratégica</p>
+      <h2>Perto de tudo que importa</h2>
+      <div class="divider" style="background:var(--gold);margin:1.5rem auto"></div>
+      <p style="color:rgba(255,255,255,.75);margin:0 auto">A combinação única que só a MontVerde oferece em Itanhangá.</p>
+      <div class="prx-g">
+        <div class="prx-c"><div class="prx-ico">🏖️</div><h4>Praia</h4><p>Barra da Tijuca e Recreio a minutos</p></div>
+        <div class="prx-c"><div class="prx-ico">🛍️</div><h4>Shoppings</h4><p>Downtown, BarraShopping e VillageMall</p></div>
+        <div class="prx-c"><div class="prx-ico">🏔️</div><h4>Montanhas</h4><p>Pedra da Gávea e Floresta da Tijuca</p></div>
+        <div class="prx-c"><div class="prx-ico">🌆</div><h4>Cidade</h4><p>Região urbana e serviços ao redor</p></div>
+      </div>
+    </div>
+  </div>
+</div><!-- /diferenciais -->
+
+<!-- ================================================================ GALERIA ================================================================ -->
+<div id="page-galeria" class="page">
+  <div class="pg-hero">
+    <img src="https://drive.google.com/thumbnail?id=1QSSpYRga2yXFvkj1TzhxIe22CBug7NHd&sz=w1920" alt="Área noturna iluminada MontVerde" class="loaded">
+    <div class="pg-hero-c"><span class="overline">Imagens da Pousada</span><h1>Galeria</h1></div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="sec-head c">
+        <p class="overline">A MontVerde em fotos</p>
+        <h2>Cada ângulo conta<br>uma história</h2>
+        <div class="divider cx"></div>
+        <p>Clique em qualquer imagem para ampliar. Use as setas ou teclado para navegar.</p>
+      </div>
+      <div class="gal-g">
+        <!-- Exterior -->
+        <div class="gi" onclick="openLB(0)"><img src="https://drive.google.com/thumbnail?id=14ARwIpk1tM3J6EqqtKYIejfNjAc5MmUf&sz=w800" alt="Vista com Pedra da Gávea" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(1)"><img src="https://drive.google.com/thumbnail?id=1JrVOeG325U_2kNBvIy7gVZFfvwI7035w&sz=w800" alt="Piscina com quiosque" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(2)"><img src="https://drive.google.com/thumbnail?id=15YD3kF5L6E3s6M1nhB8lXOs6HcvD3QuK&sz=w800" alt="Piscina dia nublado" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(3)"><img src="https://drive.google.com/thumbnail?id=1GsJHS_YKNPyRa5wpP6CNEp4WitnLF451&sz=w800" alt="Entrada da pousada" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(4)"><img src="https://drive.google.com/thumbnail?id=1j9ItMp7Nv1X6Ml-XNd2w3cjcsMwrzaUH&sz=w800" alt="Pousada com montanhas" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(5)"><img src="https://drive.google.com/thumbnail?id=1Y5Qn2tHL8sbFxOeJXenoDUlyOmEWuqun&sz=w800" alt="Área verde com guarda-sol" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(6)"><img src="https://drive.google.com/thumbnail?id=1QSSpYRga2yXFvkj1TzhxIe22CBug7NHd&sz=w800" alt="Área externa noturna" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(7)"><img src="https://drive.google.com/thumbnail?id=1h8NcA_ell4767Qr1aQN3n1AOw8xm6GQH&sz=w800" alt="Fachada com plantas" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <!-- Quartos / Visitantes -->
+        <div class="gi" onclick="openLB(8)"><img src="https://drive.google.com/thumbnail?id=10MoXr4Nxe-O0X6FYwqmJ_dWFRuDPwZEr&sz=w800" alt="Quarto 7" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(9)"><img src="https://drive.google.com/thumbnail?id=1EK5-ypWzhctID7bNvjN9vDo0EbW3uJdy&sz=w800" alt="Quarto 8" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(10)"><img src="https://drive.google.com/thumbnail?id=1LVWtzKSHFZ9fRVhyRxYZo0MaWMU93_zk&sz=w800" alt="Quarto 9" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <!-- Comodidades -->
+        <div class="gi" onclick="openLB(11)"><img src="https://drive.google.com/thumbnail?id=1X-hFWrk9rV4ffGCq2JhhAGEMga4_XPm4&sz=w800" alt="Comodidade 1" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(12)"><img src="https://drive.google.com/thumbnail?id=1bwhZKxflr8mtVvKhVsjxYqMIISXuzaGM&sz=w800" alt="Comodidade 3" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(13)"><img src="https://drive.google.com/thumbnail?id=1O5iG-K3WUtHbmW_62U3w7zv5LtJVgnva&sz=w800" alt="Comodidade 4" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(14)"><img src="https://drive.google.com/thumbnail?id=1TrTXfD5VMo0DEVGotXnowRqplWm8a04R&sz=w800" alt="Comodidade 5" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(15)"><img src="https://drive.google.com/thumbnail?id=1ba3Wcr_EWRULKux5ji-cZWs6E0lIgzOI&sz=w800" alt="Comodidade 6" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(16)"><img src="https://drive.google.com/thumbnail?id=1mD4RRMTMt-1AWBuI-QiayKzNJgJ5YUZ_&sz=w800" alt="Comodidade 7" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <!-- De Visitantes -->
+        <div class="gi" onclick="openLB(17)"><img src="https://drive.google.com/thumbnail?id=15341lbMh-4YPYAoogv5VcJD1wDMgEp0T&sz=w800" alt="Vista visitante 1" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(18)"><img src="https://drive.google.com/thumbnail?id=12jIo2pHrOJNhCuu3f_x2QaHZI6OdgYRV&sz=w800" alt="Vista visitante 2" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(19)"><img src="https://drive.google.com/thumbnail?id=1VuWVX0_kT3k3t2pnU8vMOYDMWNjpBc0K&sz=w800" alt="Vista visitante 3" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(20)"><img src="https://drive.google.com/thumbnail?id=1-7ET9h9Asp3IslRgwu0c966RaE0rTeqI&sz=w800" alt="Vista visitante 4" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(21)"><img src="https://drive.google.com/thumbnail?id=1RwkazOp4c69gVhFV8r7Wx0rbtC34WTFt&sz=w800" alt="Vista visitante 5" loading="lazy"><div class="gi-ov">⊕</div></div>
+        <div class="gi" onclick="openLB(22)"><img src="https://drive.google.com/thumbnail?id=12ZgNxfEL5uuvrVWgOFbn3UeAaOxX7HIg&sz=w800" alt="Vista visitante 6" loading="lazy"><div class="gi-ov">⊕</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gal-cta">
+    <div class="container">
+      <span class="overline">Gostou do que viu?</span>
+      <h2>Reserve sua estadia</h2>
+      <p>Venha pessoalmente conhecer cada cantinho da MontVerde.</p>
+      <span class="btn-gold" onclick="goTo('contato')">Fazer Reserva →</span>
+    </div>
+  </div>
+</div><!-- /galeria -->
+
+<!-- Lightbox -->
+<div class="lb" id="lb">
+  <button class="lb-close" onclick="closeLB()">×</button>
+  <button class="lb-prev" onclick="navLB(-1)">‹</button>
+  <img class="lb-img" id="lbImg" src="" alt="">
+  <button class="lb-next" onclick="navLB(1)">›</button>
+  <div class="lb-cnt" id="lbCnt"></div>
+</div>
+
+<!-- ================================================================ LOCALIZAÇÃO ================================================================ -->
+<div id="page-localizacao" class="page">
+  <div class="pg-hero">
+    <img src="https://drive.google.com/thumbnail?id=1pwXRfuRMXG7EuQq6bG_Kns66SKzi43s1&sz=w1920" alt="Fachada Pousada MontVerde" class="loaded">
+    <div class="pg-hero-c"><span class="overline">Itanhangá, Rio de Janeiro</span><h1>Localização</h1></div>
+  </div>
+
+  <!-- Mapa real -->
+  <section style="background:var(--surface);padding:0">
+    <div class="map-lay">
+      <div class="map-side">
+        <p class="overline">Onde Estamos</p>
+        <h2>Itanhangá,<br>Rio de Janeiro</h2>
+        <div class="divider"></div>
+        <p>Rua Itália Fausta, 105 — Itanhangá, Rio de Janeiro, RJ, 22641-440.</p>
+        <p>Localizada na Zona Oeste do Rio, a MontVerde oferece a posição estratégica perfeita — natureza preservada com acesso rápido a praias, shoppings e ao centro da cidade.</p>
+        <span class="btn-gold" style="display:inline-block;margin-top:1.5rem" onclick="goTo('contato')">Reservar Agora →</span>
+      </div>
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.8!2d-43.3485!3d-23.0115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bd2e5e8a8b8b8b8%3A0x1234567890abcdef!2sRua+It%C3%A1lia+Fausta%2C+105+-+Itanh%C3%A3ng%C3%A1%2C+Rio+de+Janeiro+-+RJ%2C+22641-440!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+          width="100%" height="520" style="border:0;display:block;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Pousada MontVerde — Rua Itália Fausta 105, Itanhangá RJ">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sec-head c">
+        <p class="overline">Proximidades</p>
+        <h2>O que está perto</h2>
+        <div class="divider cx"></div>
+        <p>Confira o que você encontra a poucos minutos da Pousada MontVerde.</p>
+      </div>
+      <div class="dist-g">
+        <div class="dc">
+          <div class="dc-hd"><div class="di">🏖️</div><h3>Praias</h3></div>
+          <div class="di-rows">
+            <div class="dr"><div class="dot"></div><div><strong>Barra da Tijuca</strong><span>Praia urbanizada, infraestrutura completa</span></div><span class="dr-t">~10 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Recreio dos Bandeirantes</strong><span>Praia tranquila e menos movimentada</span></div><span class="dr-t">~15 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Prainha</strong><span>Reserva ambiental, surf e natureza</span></div><span class="dr-t">~25 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Grumari</strong><span>Praia selvagem e preservada</span></div><span class="dr-t">~30 min</span></div>
+          </div>
+        </div>
+        <div class="dc">
+          <div class="dc-hd"><div class="di">🛍️</div><h3>Shoppings</h3></div>
+          <div class="di-rows">
+            <div class="dr"><div class="dot"></div><div><strong>Downtown Rio</strong><span>Outlets, cinema e gastronomia</span></div><span class="dr-t">~5 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>BarraShopping</strong><span>Um dos maiores do Brasil</span></div><span class="dr-t">~12 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>VillageMall</strong><span>Marcas premium e restaurantes</span></div><span class="dr-t">~15 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Supermercados & Serviços</strong><span>Tudo disponível na região</span></div><span class="dr-t">~5 min</span></div>
+          </div>
+        </div>
+        <div class="dc">
+          <div class="dc-hd"><div class="di">🏔️</div><h3>Natureza</h3></div>
+          <div class="di-rows">
+            <div class="dr"><div class="dot"></div><div><strong>Pedra da Gávea</strong><span>Trilha e vista panorâmica do Rio</span></div><span class="dr-t">~20 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Floresta da Tijuca</strong><span>Maior floresta urbana do mundo</span></div><span class="dr-t">~25 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Parque Pedra Branca</strong><span>Trilhas e natureza preservada</span></div><span class="dr-t">~15 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Lagoa de Jacarepaguá</strong><span>Esportes aquáticos e lazer</span></div><span class="dr-t">~10 min</span></div>
+          </div>
+        </div>
+        <div class="dc">
+          <div class="dc-hd"><div class="di">✈️</div><h3>Acesso</h3></div>
+          <div class="di-rows">
+            <div class="dr"><div class="dot"></div><div><strong>Aeroporto Santos Dumont</strong><span>Via Linha Amarela</span></div><span class="dr-t">~40 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Aeroporto do Galeão</strong><span>Via Linha Amarela + Vermelha</span></div><span class="dr-t">~50 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Centro do Rio</strong><span>Via Linha Amarela</span></div><span class="dr-t">~35 min</span></div>
+            <div class="dr"><div class="dot"></div><div><strong>Ipanema & Leblon</strong><span>Via Lagoa ou Joá</span></div><span class="dr-t">~25 min</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="how-band">
+    <div class="container">
+      <div class="how-hd"><p class="overline">Como Chegar</p><h2>Opções de Acesso</h2><div class="divider"></div></div>
+      <div class="how-g">
+        <div class="hw"><div class="hw-ico">🚗</div><h3>De Carro</h3><p>Acesso pela Linha Amarela ou Estrada dos Bandeirantes. Estacionamento disponível na pousada.</p></div>
+        <div class="hw"><div class="hw-ico">🚕</div><h3>Por Aplicativo</h3><p>Uber, 99 e outros aplicativos funcionam perfeitamente na região. Corrida simples do aeroporto ou centro.</p></div>
+        <div class="hw"><div class="hw-ico">🚌</div><h3>Ônibus / BRT</h3><p>Linhas de BRT (Transoeste) e ônibus municipais conectam Itanhangá ao restante da cidade com facilidade.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section style="background:var(--surface)">
+    <div class="container">
+      <div class="addr-g">
+        <div>
+          <p class="overline">Endereço Completo</p>
+          <h2 style="margin:1rem 0">Onde nos encontrar</h2>
+          <div class="divider"></div>
+          <div class="addr-items">
+            <div class="ai"><span class="ai-ico">📍</span><div><strong>Endereço</strong><span>Rua Itália Fausta, 105<br>Itanhangá, Rio de Janeiro — RJ, 22641-440</span></div></div>
+            <div class="ai"><span class="ai-ico">📱</span><div><strong>WhatsApp / Telefone</strong><span>Inserir número de contato</span></div></div>
+            <div class="ai"><span class="ai-ico">✉️</span><div><strong>E-mail</strong><span>contato@pousadamontverde.com.br</span></div></div>
+            <div class="ai"><span class="ai-ico">🕐</span><div><strong>Check-in / Check-out</strong><span>Check-in: 14h | Check-out: 12h</span></div></div>
+          </div>
+          <span class="btn-green" style="display:inline-block;margin-top:2rem" onclick="goTo('contato')">Fale Conosco →</span>
+        </div>
+        <div class="addr-img"><img src="https://drive.google.com/thumbnail?id=1h8NcA_ell4767Qr1aQN3n1AOw8xm6GQH&sz=w800" alt="Fachada MontVerde" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+</div><!-- /localizacao -->
+
+<!-- ================================================================ CONTATO ================================================================ -->
+<div id="page-contato" class="page">
+  <div class="pg-hero">
+    <img src="https://drive.google.com/thumbnail?id=16-IRSHLZoas7DKDUB20ChMvEoHkDl_Iy&sz=w1920" alt="Área social MontVerde" class="loaded">
+    <div class="pg-hero-c"><span class="overline">Reservas & Dúvidas</span><h1>Contato</h1></div>
+  </div>
+
+  <div class="bk-band">
+    <div class="container">
+      <div class="bk-in">
+        <span class="overline">Reserve sua estadia</span>
+        <h2>Verifique Disponibilidade</h2>
+        <div class="divider"></div>
+        <p>Escolha suas datas e número de hóspedes.</p>
+        <!-- MOTOR DE RESERVAS — substituir pelo HTML do provedor -->
+        <div class="bk-zone">
+          <div class="bk-row">
+            <div class="bkf"><label>Check-in</label><input type="date"></div>
+            <div class="bkf"><label>Check-out</label><input type="date"></div>
+            <div class="bkf"><label>Hóspedes</label><select><option>1 hóspede</option><option selected>2 hóspedes</option><option>3 hóspedes</option><option>4 hóspedes</option><option>5+</option></select></div>
+            <button class="btn-bk">Verificar Disponibilidade</button>
+          </div>
+        </div>
+        <!-- FIM MOTOR DE RESERVAS -->
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="ct-lay">
+        <div class="ci">
+          <p class="overline">Fale com a Gente</p>
+          <h2>Estamos aqui<br>para você</h2>
+          <div class="divider"></div>
+          <p>Tem dúvidas, quer um orçamento especial ou precisa de informações sobre alguma unidade? Nossa equipe responde com rapidez e atenção.</p>
+          <div class="ci-items">
+            <div class="ci-i"><div class="ci-ico">📱</div><div><strong>WhatsApp</strong><span>Inserir número da pousada<br><em style="font-size:.78rem;color:var(--muted)">Resposta rápida</em></span></div></div>
+            <div class="ci-i"><div class="ci-ico">✉️</div><div><strong>E-mail</strong><span>contato@pousadamontverde.com.br</span></div></div>
+            <div class="ci-i"><div class="ci-ico">📍</div><div><strong>Endereço</strong><span>Rua Itália Fausta, 105<br>Itanhangá, Rio de Janeiro — RJ</span></div></div>
+            <div class="ci-i"><div class="ci-ico">🕐</div><div><strong>Horários</strong><span>Check-in: 14h | Check-out: 12h<br>Atendimento: 8h às 22h</span></div></div>
+          </div>
+          <div class="soc-r">
+            <span class="soc-b"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>Instagram</span>
+            <span class="soc-b"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</span>
+          </div>
+        </div>
+        <div class="cf">
+          <h3 class="cf-title">Envie uma Mensagem</h3>
+          <form id="cForm">
+            <div class="fr">
+              <div class="fg"><label>Nome Completo *</label><input type="text" placeholder="Seu nome" required></div>
+              <div class="fg"><label>WhatsApp / Telefone</label><input type="tel" placeholder="(21) 99999-9999"></div>
+            </div>
+            <div class="fg"><label>E-mail *</label><input type="email" placeholder="seu@email.com" required></div>
+            <div class="fr">
+              <div class="fg"><label>Check-in</label><input type="date"></div>
+              <div class="fg"><label>Check-out</label><input type="date"></div>
+            </div>
+            <div class="fr">
+              <div class="fg"><label>Hóspedes</label><select><option value="" disabled selected>Selecione</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+              <div class="fg"><label>Tipo de Acomodação</label><select><option value="" disabled selected>Selecione</option><option>Duplo Casal</option><option>Duplo Queen</option><option>Triplo</option><option>Quádruplo</option><option>Sêxtuplo</option><option>Óctuplo</option></select></div>
+            </div>
+            <div class="fg"><label>Mensagem</label><textarea placeholder="Dúvidas, pedidos especiais..."></textarea></div>
+            <span class="btn-gold" style="display:block;text-align:center;width:100%" onclick="submitForm(event)">Enviar Mensagem</span>
+            <div class="ok-msg" id="okMsg">✓ Mensagem enviada! Retornaremos em breve.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--surface)">
+    <div class="container">
+      <div style="max-width:750px;margin:0 auto">
+        <p class="overline" style="text-align:center">Perguntas Frequentes</p>
+        <h2 style="text-align:center;margin:1rem 0">Dúvidas Comuns</h2>
+        <div class="divider cx"></div>
+        <div style="margin-top:2rem">
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><h4>O café da manhã está incluso?</h4><span class="faq-tog">+</span></div><div class="faq-ans"><p>Sim! O café da manhã é incluso em todas as estadias e é um dos pontos mais elogiados pelos nossos hóspedes.</p></div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><h4>Todos os quartos têm ar-condicionado e banheiro privativo?</h4><span class="faq-tog">+</span></div><div class="faq-ans"><p>Sim, todas as 16 unidades habitacionais possuem ar-condicionado e banheiro privativo.</p></div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><h4>Qual o horário de check-in e check-out?</h4><span class="faq-tog">+</span></div><div class="faq-ans"><p>O check-in é a partir das 14h00 e o check-out até as 12h00. Em casos especiais, consulte nossa equipe.</p></div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><h4>A pousada tem piscina e sauna?</h4><span class="faq-tog">+</span></div><div class="faq-ans"><p>Sim! Contamos com piscina e sauna disponíveis para os hóspedes, além de área verde ampla.</p></div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><h4>Aceitam grupos grandes?</h4><span class="faq-tog">+</span></div><div class="faq-ans"><p>Sim! Temos unidades sêxtuplas e óctuplas ideais para grupos. Entre em contato para montar o pacote ideal.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- /contato -->
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <span class="ft-logo" onclick="goTo('home')">MontVerde</span>
+        <p>Rua Itália Fausta, 105 — Itanhangá<br>Rio de Janeiro, RJ — 22641-440</p>
+      </div>
+      <div class="ft-col"><h4>Páginas</h4><span onclick="goTo('sobre')">Sobre</span><span onclick="goTo('acomodacoes')">Acomodações</span><span onclick="goTo('diferenciais')">Diferenciais</span><span onclick="goTo('galeria')">Galeria</span><span onclick="goTo('localizacao')">Localização</span><span onclick="goTo('contato')">Contato</span></div>
+      <div class="ft-col"><h4>Acomodações</h4><span onclick="goTo('acomodacoes')">Duplo Casal</span><span onclick="goTo('acomodacoes')">Duplo Queen</span><span onclick="goTo('acomodacoes')">Triplo</span><span onclick="goTo('acomodacoes')">Quádruplo</span><span onclick="goTo('acomodacoes')">Sêxtuplo</span><span onclick="goTo('acomodacoes')">Óctuplo</span></div>
+      <div class="ft-col"><h4>Legal</h4><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a><a href="#">Cancelamento</a><a href="#">LGPD</a></div>
+    </div>
+    <div class="ft-bot">
+      <p>&copy; 2025 Pousada MontVerde. Todos os direitos reservados.</p>
+      <p>Desenvolvido por <a href="#">Komplexa Hotéis</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/[NUMERO]?text=Olá! Gostaria de informações sobre a Pousada MontVerde." class="wa" target="_blank" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- Cookie -->
+<div class="ck" id="ck">
+  <div class="ck-in">
+    <p>Utilizamos cookies para melhorar sua experiência. Ao continuar, você concorda com nossa <a href="#">Política de Privacidade</a>.</p>
+    <span class="btn-gold" style="font-size:.75rem;padding:.55rem 1.3rem;white-space:nowrap;cursor:pointer" onclick="document.getElementById('ck').style.display='none';localStorage.setItem('ck','1')">Aceitar</span>
+  </div>
+</div>
+
+<script>
+// === LIGHTBOX DATA (23 fotos) ===
+const LB_SRCS = [
+  'https://drive.google.com/thumbnail?id=14ARwIpk1tM3J6EqqtKYIejfNjAc5MmUf&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1JrVOeG325U_2kNBvIy7gVZFfvwI7035w&sz=w1400',
+  'https://drive.google.com/thumbnail?id=15YD3kF5L6E3s6M1nhB8lXOs6HcvD3QuK&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1GsJHS_YKNPyRa5wpP6CNEp4WitnLF451&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1j9ItMp7Nv1X6Ml-XNd2w3cjcsMwrzaUH&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1Y5Qn2tHL8sbFxOeJXenoDUlyOmEWuqun&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1QSSpYRga2yXFvkj1TzhxIe22CBug7NHd&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1h8NcA_ell4767Qr1aQN3n1AOw8xm6GQH&sz=w1400',
+  'https://drive.google.com/thumbnail?id=10MoXr4Nxe-O0X6FYwqmJ_dWFRuDPwZEr&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1EK5-ypWzhctID7bNvjN9vDo0EbW3uJdy&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1LVWtzKSHFZ9fRVhyRxYZo0MaWMU93_zk&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1X-hFWrk9rV4ffGCq2JhhAGEMga4_XPm4&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1bwhZKxflr8mtVvKhVsjxYqMIISXuzaGM&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1O5iG-K3WUtHbmW_62U3w7zv5LtJVgnva&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1TrTXfD5VMo0DEVGotXnowRqplWm8a04R&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1ba3Wcr_EWRULKux5ji-cZWs6E0lIgzOI&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1mD4RRMTMt-1AWBuI-QiayKzNJgJ5YUZ_&sz=w1400',
+  'https://drive.google.com/thumbnail?id=15341lbMh-4YPYAoogv5VcJD1wDMgEp0T&sz=w1400',
+  'https://drive.google.com/thumbnail?id=12jIo2pHrOJNhCuu3f_x2QaHZI6OdgYRV&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1VuWVX0_kT3k3t2pnU8vMOYDMWNjpBc0K&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1-7ET9h9Asp3IslRgwu0c966RaE0rTeqI&sz=w1400',
+  'https://drive.google.com/thumbnail?id=1RwkazOp4c69gVhFV8r7Wx0rbtC34WTFt&sz=w1400',
+  'https://drive.google.com/thumbnail?id=12ZgNxfEL5uuvrVWgOFbn3UeAaOxX7HIg&sz=w1400'
+];
+
+// === ROUTING ===
+const PAGES = ['home','sobre','acomodacoes','diferenciais','galeria','localizacao','contato'];
+let cur = 'home';
+
+function goTo(page) {
+  if (!PAGES.includes(page)) return;
+  document.getElementById('page-'+cur)?.classList.remove('active');
+  document.getElementById('page-'+page)?.classList.add('active');
+  cur = page;
+  window.scrollTo({top:0,behavior:'instant'});
+  updateHdr(page);
+  updateNav(page);
+  history.pushState({page},'','#'+page);
+  // Trigger lazy loads for newly visible images
+  document.querySelectorAll('#page-'+page+' img[loading="lazy"]').forEach(img => {
+    if (!img.classList.contains('loaded')) {
+      img.addEventListener('load', () => img.classList.add('loaded'), {once:true});
+      if (img.complete) img.classList.add('loaded');
+    }
+  });
+}
+
+function updateHdr(page) {
+  const h = document.getElementById('hdr');
+  if (page === 'home') {
+    h.classList.add('hero-mode'); h.classList.remove('solid');
+  } else {
+    h.classList.remove('hero-mode'); h.classList.add('solid');
+  }
+}
+
+function updateNav(page) {
+  document.querySelectorAll('.nav a').forEach(a => a.classList.toggle('active', a.dataset.page === page));
+}
+
+window.addEventListener('scroll', () => {
+  if (cur !== 'home') return;
+  const h = document.getElementById('hdr');
+  if (window.scrollY > 80) { h.classList.add('solid'); h.classList.remove('hero-mode'); }
+  else { h.classList.remove('solid'); h.classList.add('hero-mode'); }
+});
+
+window.addEventListener('popstate', e => {
+  const p = e.state?.page || 'home';
+  document.getElementById('page-'+cur)?.classList.remove('active');
+  document.getElementById('page-'+p)?.classList.add('active');
+  cur = p; updateHdr(p); updateNav(p);
+});
+
+// Handle hash on load
+(function(){
+  const h = location.hash.replace('#','');
+  if (PAGES.includes(h) && h !== 'home') goTo(h);
+})();
+
+// === MOBILE MENU ===
+const ham = document.getElementById('ham');
+const mob = document.getElementById('mobnav');
+ham.addEventListener('click', () => {
+  ham.classList.toggle('open'); mob.classList.toggle('open');
+  document.body.style.overflow = mob.classList.contains('open') ? 'hidden' : '';
+});
+function closeMob() {
+  ham.classList.remove('open'); mob.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// === ROOM FILTER ===
+function filterRooms(type, btn) {
+  document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#roomsGrid .rc').forEach(rc => {
+    rc.style.display = (type === 'all' || rc.dataset.type === type) ? '' : 'none';
+  });
+}
+
+// === LIGHTBOX ===
+let lbCur = 0;
+function openLB(i) {
+  lbCur = i;
+  document.getElementById('lbImg').src = LB_SRCS[i];
+  document.getElementById('lbCnt').textContent = (i+1)+' / '+LB_SRCS.length;
+  document.getElementById('lb').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLB() {
+  document.getElementById('lb').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function navLB(d) {
+  lbCur = (lbCur+d+LB_SRCS.length)%LB_SRCS.length;
+  document.getElementById('lbImg').src = LB_SRCS[lbCur];
+  document.getElementById('lbCnt').textContent = (lbCur+1)+' / '+LB_SRCS.length;
+}
+document.getElementById('lb').addEventListener('click', e => { if(e.target===document.getElementById('lb')) closeLB(); });
+document.addEventListener('keydown', e => {
+  if (!document.getElementById('lb').classList.contains('open')) return;
+  if (e.key==='Escape') closeLB();
+  if (e.key==='ArrowLeft') navLB(-1);
+  if (e.key==='ArrowRight') navLB(1);
+});
+
+// === FAQ ===
+function toggleFaq(q) {
+  const item = q.parentElement;
+  const open = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if (!open) item.classList.add('open');
+}
+
+// === FORM ===
+function submitForm(e) {
+  e.preventDefault();
+  document.getElementById('okMsg').classList.add('show');
+  document.getElementById('cForm').reset();
+  setTimeout(() => document.getElementById('okMsg').classList.remove('show'), 5000);
+}
+
+// === COOKIE ===
+if (localStorage.getItem('ck')) document.getElementById('ck').style.display = 'none';
+
+// === LAZY LOAD for initial page ===
+document.querySelectorAll('#page-home img, img[fetchpriority="high"]').forEach(img => {
+  if (img.complete) img.classList.add('loaded');
+  else img.addEventListener('load', () => img.classList.add('loaded'), {once:true});
+});
+</script>
+</body>
+</html>
